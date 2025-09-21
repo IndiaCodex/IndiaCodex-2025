@@ -1,0 +1,25 @@
+{
+  "name": "acremint-contracts",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Cardano smart contracts for land tokenization platform",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/acremint"
+  },
+  "scripts": {
+    "build": "aiken build",
+    "check": "aiken check",
+    "test": "aiken test",
+    "blueprint": "aiken blueprint apply -o plutus.json",
+    "deploy:preprod": "node scripts/deploy-preprod.js",
+    "deploy:mainnet": "node scripts/deploy-mainnet.js"
+  },
+  "dependencies": {
+    "@meshsdk/core": "^1.5.18",
+    "@meshsdk/core-cst": "^1.5.18"
+  },
+  "devDependencies": {
+    "aiken": "latest"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "acremint-cardano-contracts",
+  "version": "1.0.0",
+  "description": "Cardano smart contracts for AcreMint real estate tokenization platform",
+  "main": "index.js",
+  "scripts": {
+    "build:aiken": "cd aiken && aiken build",
+    "check:aiken": "cd aiken && aiken check", 
+    "test:aiken": "cd aiken && aiken test",
+    "blueprint": "cd aiken && aiken blueprint apply -o plutus.json",
+    "deploy:preprod": "node scripts/deploy-preprod.js",
+    "deploy:mainnet": "node scripts/deploy-mainnet.js",
+    "clean": "cd aiken && rm -rf artifacts/ plutus.json"
+  },
+  "keywords": [
+    "cardano",
+    "plutus", 
+    "aiken",
+    "real-estate",
+    "tokenization",
+    "blockchain",
+    "ada"
+  ],
+  "author": "Team Web 4.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/acremint"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@meshsdk/core": "^1.5.18",
+    "@meshsdk/core-cst": "^1.5.18"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
