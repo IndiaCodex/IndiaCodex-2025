@@ -1,51 +1,95 @@
-# IndiaCodex 2025
+Decentralized Product Passport: A Supply Chain Tracker on Cardano 🚀
+A hackathon project demonstrating a transparent and tamper-proof supply chain solution. This system tracks a product's journey and mints its entire history as a unique "Digital Passport" NFT on the Cardano blockchain, verifiable by anyone with a QR code.
 
+The Problem 🤔
+For small and medium-sized businesses—like a specialty coffee grower in Araku Valley or a pearl artisan here in Hyderabad—proving the authenticity of their products to a global audience is a massive challenge.
 
-Welcome to [**IndiaCodex'25 Hackathon**](https://www.indiacodex.com) powered by [**Nucast Labs**](https://nucast.io/)
-Please find attached the rules and steps to submit your project for the hackathon :
+Lack of Trust: How can a customer be sure a product is genuine?
 
-## Step - 1: Fork the repository
+Counterfeiting: High-value goods are easily copied, damaging brand reputation.
 
-Fork the given repository to your GitHub profile.
+High Costs: Traditional supply chain solutions are too expensive and complex for small businesses.
 
+Our Solution ✅
+Our project creates a "Digital Passport" for physical products using the power of the Cardano blockchain.
 
-## Step - 2: Create your folder
+It's a simple two-phase system:
 
-After forking the repository, clone the repository to your pc/desktop, and then create a folder with your **TeamName** as the folder name.
+Off-Chain Tracking: Businesses log each step of the product's journey (e.g., "Materials Sourced," "Shipped") via a simple API. This is fast and free.
 
-Unclear about cloning? No problem, we've got your back. Click [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to learn about it.
+On-Chain Finalization: Once the journey is complete, the system takes the entire history and mints a unique Cardano NFT. The journey is embedded forever into the NFT's metadata, creating an unforgeable certificate of authenticity.
 
-## Step - 3: Project Code Base
+Key Features ✨
+Track Product Journeys: Log unlimited status updates for any product via a REST API.
 
-Push Your code base in this folder.
-This should include all your files for frontend as well as the backend
+Mint a Digital Passport: Finalize a product's history by minting a unique Cardano NFT with the journey embedded in its metadata (following the CIP-25 standard).
 
-## Step - 4: Team Info and Project Info
+Instant Verification via QR Code: Automatically generate a scannable QR code that links directly to the transaction on a public blockchain explorer.
 
-In your **TeamName** folder, make sure to include the below details in the README.md:
+Built with a robust and scalable Java (Spring Boot) backend.
 
-1. Your Project
-2. Your Project's Description
-3. What problem you are trying to solve
-4. Tech Stack used while building the project
-5. Project Demo Photos, Videos
-6. If your project is deployed, then include the Live Project Link
-7. Your PPT link (Make sure to upload the PPT in this folder along with the project)
-8. Your Team Members' Info.
+Tech Stack 🛠️
+Backend: Java 17, Spring Boot 3
 
-## Step - 5: Submitting the code: Making a Pull request
+Blockchain: Cardano (Preprod Testnet)
 
-After you have pushed your files and code base,
-[create an issue](https://github.com/IndiaCodex/IndiaCodex-2025/issues) in the main repository as:
+Cardano Integration: cardano-client-lib
 
-- Issue: Team Name: Submission
-- Issue description should include a small glimpse of your project, what is it doing, and how are you trying to achieve it.
+Frontend: HTML, Tailwind CSS, Vanilla JavaScript
 
-After the issue is assigned, make a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) from your forked repo to this repo's main branch while mentioning issue no. assigned to it.
+Build Tool: Maven
 
-## Guides and Rules for submission:
+Live Demo Flow 🎬
+This project is designed for a live demonstration.
 
-1. Make sure you fork the repository first, and create a folder with your team name.
-2. Make all your code added to your forked repo, and then push the code to your main branch after your project is complete.
-3. Make sure to push files to your folder only.
-4. Changing or doing any edits to other folders is strictly prohibited.
+Track Steps: Using the web UI, add several status updates for a new productId (e.g., "HYD-COFFEE-001"). The UI will log these intermediate steps.
+
+Finalize & Mint: Click the "Finalize & Mint NFT" button. This calls the backend to create, sign, and submit the minting transaction to the Cardano blockchain.
+
+Get Proof: A transaction hash is returned upon success.
+
+Scan the QR Code: The UI fetches and displays a QR code. When scanned, it opens the Cardanoscan explorer page, showing the newly minted NFT and its metadata—the product's complete, permanent, and verifiable history.
+
+API Endpoints 🔌
+POST /api/track
+
+Body: {"productId": "string", "status": "string", "timestamp": "ISO_DATE_STRING"}
+
+Description: Adds a status update to the product's in-memory journey.
+
+POST /api/finalize/{productId}
+
+Description: Takes all tracked steps for the given productId, mints an NFT with the history in its metadata, and returns the transaction hash.
+
+GET /api/qr/{txHash}
+
+Description: Returns a PNG image of a QR code that links to the specified transaction hash on the Preprod Cardanoscan explorer.
+
+How to Run Locally ⚙️
+Clone the repository:
+
+Bash
+
+git clone https://github.com/HARSHVASHISHTA/IndiaCodex-2025
+Prerequisites:
+
+Java 17 or higher
+
+Maven
+
+Configuration:
+
+You will need a free Blockfrost API key for the Preprod network.
+
+You will need a 24-word recovery phrase for a Preprod testnet wallet.
+
+Fund the wallet address using the official Cardano Faucet.
+
+Start the application:
+
+Bash
+
+mvn spring-boot:run
+Open the index.html file in your browser to interact with the frontend.
+
+Presentation Slide: https://docs.google.com/presentation/d/1MYq5Fx9dZMO6AiWRpgcmG4nlYWn60Qqbu3gd3zpMWj8/edit?usp=sharing
