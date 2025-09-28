@@ -1,51 +1,181 @@
-# IndiaCodex 2025
+# ScrollVibe - Scroll to Earn Social Media Platform
 
+Email: testingtesla7@gmail.com 
 
-Welcome to [**IndiaCodex'25 Hackathon**](https://www.indiacodex.com) powered by [**Nucast Labs**](https://nucast.io/)
-Please find attached the rules and steps to submit your project for the hackathon :
+## Project Description
 
-## Step - 1: Fork the repository
+ScrollVibe is a revolutionary social media platform that rewards users for engaging with content. Built on the Cardano blockchain, it combines the addictive nature of short-form video content with a tokenized economy where users earn $SCROLL tokens simply by scrolling through reels and $VIBE tokens for creating and boosting content.
 
-Fork the given repository to your GitHub profile.
+## Problem We're Solving
 
+Traditional social media platforms extract value from users' attention and data without sharing the profits. Content creators struggle to monetize their work, and users spend countless hours consuming content without any tangible rewards. ScrollVibe solves this by:
 
-## Step - 2: Create your folder
+- **Rewarding User Engagement**: Users earn $SCROLL tokens for scrolling, liking, commenting, and sharing
+- **Creator Monetization**: Content creators earn through tips, boosts, and engagement rewards
+- **Decentralized Economy**: Built on Cardano blockchain ensuring transparency and true ownership
+- **Sustainable Tokenomics**: Balanced token distribution with staking, governance, and utility features
 
-After forking the repository, clone the repository to your pc/desktop, and then create a folder with your **TeamName** as the folder name.
+## Tech Stack
 
-Unclear about cloning? No problem, we've got your back. Click [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to learn about it.
+### Frontend
+- **Next.js 14** - React framework with App Router
+- **TypeScript** - Type-safe development
+- **Styled Components** - CSS-in-JS styling
+- **Tailwind CSS** - Utility-first CSS framework
 
-## Step - 3: Project Code Base
+### Blockchain & Web3
+- **Cardano Blockchain** - Layer 1 blockchain for smart contracts
+- **Mesh SDK** - Cardano development toolkit
+- **UTXOS Wallet** - Secure wallet integration
+- **Blockfrost API** - Cardano blockchain data provider
 
-Push Your code base in this folder.
-This should include all your files for frontend as well as the backend
+### Backend & APIs
+- **Next.js API Routes** - Server-side functionality
+- **Pinata IPFS** - Decentralized file storage
+- **Web3 SDK** - Blockchain interactions
 
-## Step - 4: Team Info and Project Info
+### Development Tools
+- **ESLint** - Code linting
+- **Prettier** - Code formatting
+- **Git** - Version control
 
-In your **TeamName** folder, make sure to include the below details in the README.md:
+## Key Features
 
-1. Your Project
-2. Your Project's Description
-3. What problem you are trying to solve
-4. Tech Stack used while building the project
-5. Project Demo Photos, Videos
-6. If your project is deployed, then include the Live Project Link
-7. Your PPT link (Make sure to upload the PPT in this folder along with the project)
-8. Your Team Members' Info.
+### 🎬 Content Creation & Sharing
+- Upload and share short-form video content (reels)
+- IPFS-based decentralized storage
+- Rich metadata and tagging system
 
-## Step - 5: Submitting the code: Making a Pull request
+### 💰 Tokenized Economy
+- **$SCROLL Tokens**: Earned through scrolling and engagement
+- **$VIBE Tokens**: Used for boosting content and tipping creators
+- Real-time token balance tracking
 
-After you have pushed your files and code base,
-[create an issue](https://github.com/IndiaCodex/IndiaCodex-2025/issues) in the main repository as:
+### 🏆 Gamification
+- Daily scroll streaks and challenges
+- Leaderboards and achievements
+- Profile badges and reputation system
 
-- Issue: Team Name: Submission
-- Issue description should include a small glimpse of your project, what is it doing, and how are you trying to achieve it.
+### 🎯 Advanced Features
+- **Staking System**: Stake tokens for additional rewards
+- **Governance DAO**: Community-driven platform decisions
+- **NFT Minting**: Convert special moments into NFTs
+- **Reel Battles**: Competitive content challenges
 
-After the issue is assigned, make a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) from your forked repo to this repo's main branch while mentioning issue no. assigned to it.
+### 🔐 Security & Decentralization
+- Secure UTXOS wallet integration
+- Server-side API key protection
+- Blockchain-based transparency
 
-## Guides and Rules for submission:
+## Project Demo
 
-1. Make sure you fork the repository first, and create a folder with your team name.
-2. Make all your code added to your forked repo, and then push the code to your main branch after your project is complete.
-3. Make sure to push files to your folder only.
-4. Changing or doing any edits to other folders is strictly prohibited.
+### Screenshots
+*[Demo photos will be uploaded here]*
+
+### Video Demo
+*[Demo video will be uploaded here]*
+
+### Live Project Link
+*[Live deployment link will be added here]*
+
+## Presentation
+
+https://docs.google.com/presentation/d/13U9qxR3R5iIV7_3niQpa00SQuVmF4GXr/edit?usp=drive_link&ouid=116448651302795570068&rtpof=true&sd=true
+
+## Team GOOSE 🦢
+
+We are a passionate team of 3 developers committed to revolutionizing social media through blockchain technology:
+
+### Team Members
+
+**Nivesh** - [@nickthelegend](https://github.com/nickthelegend)
+- Full Stack Developer
+- Blockchain Integration Specialist
+- UI/UX Design
+
+**Dakshith** - [@cagmero](https://github.com/cagmero)  
+- Frontend Developer
+- Smart Contract Development
+- Token Economics Design
+
+**Jithendranath**
+- Backend Developer
+- DevOps & Deployment
+- API Integration
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
+- Cardano wallet (Nami, Eternl, etc.)
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/nickthelegend/cardano-project.git
+cd scrollvibe
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Set up environment variables
+```bash
+cp .env.example .env.local
+```
+
+4. Configure your environment variables:
+```env
+NEXT_PUBLIC_UTXOS_PROJECT_ID=your_project_id
+BLOCKFROST_API_KEY_PREPROD=your_blockfrost_key
+PINATA_JWT=your_pinata_jwt
+```
+
+5. Run the development server
+```bash
+npm run dev
+```
+
+6. Open [http://localhost:3000](http://localhost:3000) in your browser
+
+## Architecture
+
+### Smart Contract Integration
+- UTXOS-based wallet authentication
+- Secure transaction signing
+- Token minting and distribution
+
+### Token Economics
+- **$SCROLL**: Utility token for platform engagement
+- **$VIBE**: Governance and creator economy token
+- Sustainable reward distribution algorithm
+
+### Data Flow
+1. User connects Cardano wallet
+2. Content uploaded to IPFS
+3. Engagement tracked on-chain
+4. Tokens distributed automatically
+5. Real-time balance updates
+
+## Contributing
+
+We welcome contributions from the community! Please read our contributing guidelines and submit pull requests for any improvements.
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Acknowledgments
+
+- Cardano Foundation for blockchain infrastructure
+- Mesh SDK team for development tools
+- UTXOS team for wallet integration
+- Our amazing community of early adopters
+
+---
+
+**Built with ❤️ by Team GOOSE for the future of decentralized social media**
