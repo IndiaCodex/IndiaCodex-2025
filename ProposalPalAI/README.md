@@ -1,3 +1,5 @@
+# Email: harish@gaianet.ai
+
 # Team Name: ProposalPalAI
 ## ProposalPal AI - Cardano Governance App
 
